@@ -5,7 +5,7 @@ title: Hoang (Henry) Nguyen
 
 <section class="hero">
   <div class="hero-text">
-    <img class="hero-photo" src="{{ '/assets/images/avatar-small.jpg' | relative_url }}" alt="Portrait of Hoang (Henry) Nguyen" width="320" height="320">
+    <img class="hero-photo" src="{{ '/assets/images/avatar-small.jpg' | relative_url }}" alt="Portrait of Hoang (Henry) Nguyen" width="520" height="520">
     <h1>Hoang (Henry) Nguyen</h1>
     <p class="hero-role">Machine Learning Engineer at Atlassian. I research decision-making agents, causal reasoning and time-series forecasting.</p>
     {% include profile-links.html %}
