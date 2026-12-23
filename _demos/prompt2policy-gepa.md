@@ -98,7 +98,7 @@ Each session trains for 1 million steps — a tenth of the standard budget for t
 environment. Given the full budget, the same family of reward walks six metres before
 falling:
 
-<figure>
+<figure class="figure-narrow">
   <video class="demo-video" controls preload="metadata" muted loop>
     <source src="{{ '/assets/videos/prompt2policy/humanoid-3m.mp4' | relative_url }}" type="video/mp4">
   </video>

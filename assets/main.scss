@@ -202,6 +202,8 @@ main:focus { outline: none; }
   font-weight: 600;
 }
 
+.keep-together { white-space: nowrap; }
+
 .more a, .demo-links a { margin-right: 1.4rem; font-weight: 600; }
 
 .timeline li {
@@ -225,6 +227,8 @@ main:focus { outline: none; }
   p { margin-bottom: 0; }
 }
 
+.post-content > .demo-list { margin-top: 2.25rem; }
+
 .demo-meta { color: $muted; }
 
 /* Responsive 16:9 embed */
@@ -244,6 +248,9 @@ main:focus { outline: none; }
 }
 
 figure { margin: 1.75rem 0; }
+
+/* Square clips would otherwise be taller than a laptop screen. */
+.figure-narrow { max-width: 28rem; }
 
 figcaption {
   margin-top: 0.6rem;
@@ -329,6 +336,8 @@ pre, code {
   li strong:first-child { color: $muted; font-weight: 600; }
 
   li em:first-of-type {
+    display: inline-block;
+    text-wrap: balance;
     color: $navy;
     font-size: 1.2rem;
     font-style: normal;
@@ -354,14 +363,22 @@ details[open] summary::before { content: "\2212\00a0"; }
 
 /* ── Small screens ── */
 @media screen and (max-width: 860px) {
-  .hero { grid-template-columns: minmax(0, 1fr); padding: 1rem 0 4rem; }
-  .hero-demo { max-width: 27rem; }
+  .hero {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 18rem);
+    gap: 2rem 2.5rem;
+    padding: 1rem 0 4rem;
+  }
 
   .home-section,
   .page-publications .post-content { grid-template-columns: minmax(0, 1fr); }
 
   .page-publications .post-content > * { grid-column: 1; }
   .page-publications .post-content > h3 { margin-bottom: 1rem; }
+}
+
+@media screen and (max-width: 680px) {
+  .hero { grid-template-columns: minmax(0, 1fr); }
+  .hero-demo { max-width: 27rem; }
 }
 
 @media screen and (max-width: 600px) {

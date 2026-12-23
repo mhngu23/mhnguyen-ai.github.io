@@ -8,6 +8,11 @@ collections:
     permalink: /demos/:name/
 
 defaults:
+  # Picture shown when a page is shared.
+  - scope:
+      path: ""
+    values:
+      image: /assets/images/avatar-small.jpg
   - scope:
       path: ""
       type: demos

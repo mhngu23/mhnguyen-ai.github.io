@@ -1,7 +1,17 @@
-# Papers shown on the homepage, in this order.
+# Newest peer-reviewed papers, shown on the homepage in this order.
+# When adding one to publications.md, add it at the top here and drop the last.
 - venue: AAMAS 2027
   title: "CLAP: Multi-Step Action-to-Goal Planning via Causality-Guided LLM Agents"
   summary: "Learns how an environment behaves from past trajectories, then uses that model to pick the subgoals an LLM agent should pursue."
+
+- venue: AAMAS 2027
+  title: "Steering Frozen Vision-Language Models with Retrieved Action Labels"
+  summary: "Helps a vision-language model choose better actions by looking up what an expert did in similar situations. The model needs no training."
+
+- venue: NeurIPS 2026
+  title: "SteerCast: Retrieval-Based Latent Steering for Decoder-Only Time Series Forecasting"
+  url: https://openreview.net/pdf?id=DRNgEw9MBD
+  summary: "Improves a forecasting model as it runs by retrieving similar past cases and using them to steer its predictions. The model's parameters stay unchanged."
 
 - venue: TMLR 2026
   title: "CausalPlan: Empowering Efficient LLM Multi-Agent Collaboration Through Causality-Driven Planning"
@@ -13,8 +23,3 @@
   title: "Reviving Error Correction in Modern Deep Time-Series Forecasting"
   url: https://arxiv.org/pdf/2605.21088
   summary: "Corrects the errors that build up in long-range forecasts. It works with existing forecasting models without retraining them."
-
-- venue: IJCAI 2025
-  title: "Beyond the Known: Decision Making with Counterfactual Reasoning Decision Transformer"
-  url: https://arxiv.org/pdf/2505.09114
-  summary: "Generates counterfactual experience to train Decision Transformers, with the clearest gains when data is limited or the environment changes."

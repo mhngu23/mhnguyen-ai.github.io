@@ -11,22 +11,30 @@ title: Hoang (Henry) Nguyen
     {% include profile-links.html %}
   </div>
   <figure class="hero-demo">
-    <video controls muted loop playsinline preload="none" width="480" height="540" poster="{{ '/assets/images/reward-before-after.jpg' | relative_url }}" aria-label="Two simulated HalfCheetah robots told to run forward. The top one pitches nose-down. The bottom one runs level.">
+    <video controls autoplay muted loop playsinline width="480" height="540" poster="{{ '/assets/images/reward-before-after.jpg' | relative_url }}" aria-label="Two simulated HalfCheetah robots told to run forward. The top one pitches nose-down. The bottom one runs level.">
       <source src="{{ '/assets/videos/prompt2policy/reward-before-after.mp4' | relative_url }}" type="video/mp4">
     </video>
-    <figcaption>Both robots were trained to run forward, using rewards written by a language model. Top: the original prompt. Bottom: the prompt after automatic improvement. <a href="{{ '/demos/prompt2policy-gepa/' | relative_url }}">How it works</a></figcaption>
+    <script>
+      // Leave the video paused for people who ask their device for less motion.
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const video = document.querySelector('.hero-demo video');
+        video.autoplay = false;
+        video.pause();
+      }
+    </script>
+    <figcaption>Both robots were trained to run forward, using rewards written by a language model. Top: the original prompt. Bottom: the prompt after automatic improvement. <a class="keep-together" href="{{ '/demos/prompt2policy-gepa/' | relative_url }}">How it works</a></figcaption>
   </figure>
 </section>
 
 <section class="home-section">
-  <h2>Selected papers</h2>
+  <h2>Recent publications</h2>
   <div>
     <ul class="paper-list">
-      {%- for paper in site.data.selected_papers %}
+      {%- for paper in site.data.recent_publications %}
       <li>
         <p class="venue">{{ paper.venue }}</p>
         <h3>{% if paper.url %}<a href="{{ paper.url }}">{{ paper.title | escape }}</a>{% else %}{{ paper.title | escape }}{% endif %}</h3>
-        <p>{{ paper.summary | escape }}{% if paper.demo %} <a href="{{ paper.demo | relative_url }}">Watch the demo</a>{% endif %}</p>
+        <p>{{ paper.summary | escape }}{% if paper.demo %} <a class="keep-together" href="{{ paper.demo | relative_url }}">Watch the demo</a>{% endif %}</p>
       </li>
       {%- endfor %}
     </ul>
@@ -71,6 +79,5 @@ title: Hoang (Henry) Nguyen
   <h2>Contact</h2>
   <div>
     <p>I'm always open to collaboration and new opportunities in AI/ML research and applied projects. Email me at <a href="mailto:minhhoangnguyen0911@gmail.com">minhhoangnguyen0911@gmail.com</a>.</p>
-    {% include profile-links.html all=true %}
   </div>
 </section>
