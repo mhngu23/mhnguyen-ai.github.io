@@ -4,7 +4,7 @@ title: Publications
 permalink: /publications/
 ---
 
-## 📚 Peer-Reviewed Publications
+## Peer-Reviewed Publications
 
 ### 2027
 
@@ -118,7 +118,7 @@ permalink: /publications/
 
 ---
 
-## 📄 Preprints
+## Preprints
 
 <p class="preprint-note">Under review / not yet peer-reviewed.</p>
 

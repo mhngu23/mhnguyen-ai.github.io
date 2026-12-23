@@ -1,0 +1,13 @@
+<footer class="footer">
+  <div class="wrapper footer-inner">
+    <nav aria-label="More pages">
+      <ul class="profile-links">
+        {%- for path in site.footer_pages -%}
+          {%- assign item = site.pages | where: "path", path | first %}
+        <li><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+    {% include profile-links.html all=true %}
+  </div>
+</footer>

@@ -1,0 +1,14 @@
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrapper masthead-inner">
+    <a class="masthead-name" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+    <nav class="masthead-nav" aria-label="Main">
+      {%- for path in site.header_pages -%}
+        {%- assign item = site.pages | where: "path", path | first -%}
+        {%- if item.title %}
+      <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% elsif item.url == '/demos/' and page.collection == 'demos' %} aria-current="true"{% endif %}>{{ item.title | escape }}</a>
+        {%- endif -%}
+      {%- endfor %}
+    </nav>
+  </div>
+</header>

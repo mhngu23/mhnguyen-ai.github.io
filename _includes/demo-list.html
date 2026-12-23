@@ -1,0 +1,17 @@
+{%- assign demos = site.demos | sort: "date" | reverse -%}
+<ul class="demo-list">
+  {%- for demo in demos %}
+  <li class="demo-item">
+    {%- if demo.thumb %}
+    <img src="{{ demo.thumb | relative_url }}" alt="{{ demo.thumb_alt | escape }}" width="640" height="360" loading="lazy">
+    {%- endif %}
+    <div>
+      <{{ include.heading }} class="demo-title"><a href="{{ demo.url | relative_url }}">{{ demo.title | escape }}</a></{{ include.heading }}>
+      {%- if demo.venue %}
+      <p class="demo-meta">{{ demo.venue | escape }}</p>
+      {%- endif %}
+      <p>{{ demo.summary | escape }}</p>
+    </div>
+  </li>
+  {%- endfor %}
+</ul>

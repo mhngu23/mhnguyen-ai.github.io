@@ -1,0 +1,20 @@
+# Papers shown on the homepage, in this order.
+- venue: AAMAS 2027
+  title: "CLAP: Multi-Step Action-to-Goal Planning via Causality-Guided LLM Agents"
+  summary: "Learns how an environment behaves from past trajectories, then uses that model to pick the subgoals an LLM agent should pursue."
+
+- venue: TMLR 2026
+  title: "CausalPlan: Empowering Efficient LLM Multi-Agent Collaboration Through Causality-Driven Planning"
+  url: https://arxiv.org/pdf/2508.13721
+  demo: /demos/causalplan/
+  summary: "Learns how earlier actions and the current state shape what should happen next, then rescores an LLM agent's proposed actions. The LLM needs no fine-tuning."
+
+- venue: ICML 2026
+  title: "Reviving Error Correction in Modern Deep Time-Series Forecasting"
+  url: https://arxiv.org/pdf/2605.21088
+  summary: "Corrects the errors that build up in long-range forecasts. It works with existing forecasting models without retraining them."
+
+- venue: IJCAI 2025
+  title: "Beyond the Known: Decision Making with Counterfactual Reasoning Decision Transformer"
+  url: https://arxiv.org/pdf/2505.09114
+  summary: "Generates counterfactual experience to train Decision Transformers, with the clearest gains when data is limited or the environment changes."

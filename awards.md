@@ -4,7 +4,7 @@ title: Awards
 permalink: /awards/
 ---
 
-## 🏆 Awards
+## Awards
 
 - **IJCAI Student Travel Grant** · May 2025  
   Issued by IJCAI 2025. Awarded US$1,000 — selected as 1 of 303 applicants.
@@ -19,7 +19,7 @@ permalink: /awards/
 
 ---
 
-## 📜 Certifications
+## Certifications
 
 - **Generative AI with Large Language Models** (DeepLearning.AI) · Nov. 2025
 - **Deep Learning Specialization** (DeepLearning.AI) · Feb. 2022

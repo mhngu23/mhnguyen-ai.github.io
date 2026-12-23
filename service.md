@@ -4,7 +4,7 @@ title: Professional Service
 permalink: /service/
 ---
 
-## 📝 Reviewing
+## Reviewing
 
 **Reviewer** · NeurIPS 2026  
 Conference on Neural Information Processing Systems
@@ -12,7 +12,7 @@ Conference on Neural Information Processing Systems
 
 ---
 
-## 🤝 Volunteering
+## Volunteering
 
 **Student Representative** · April 2025 – Present  
 Deakin University · Geelong, Australia

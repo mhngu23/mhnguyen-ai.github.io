@@ -1,6 +1,8 @@
 ---
 title: "Teaching a Language Model to Write Better Reward Functions"
 summary: "Evolving the prompt that guides reward authoring, scored by the performance of the robots it produces — entirely on open-weight models."
+thumb: /assets/images/demos/prompt2policy.jpg
+thumb_alt: "Simulated humanoid robot standing upright on a checkered floor"
 ---
 
 Writing the reward function is the hard part of reinforcement learning. You describe what

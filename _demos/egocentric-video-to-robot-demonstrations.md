@@ -1,6 +1,8 @@
 ---
 title: "From Egocentric Video to Robot Demonstrations"
 summary: "Turning ordinary head-mounted-camera footage of a person doing a task into the same task performed by a robot, in the same real scene."
+thumb: /assets/images/demos/egocentric.jpg
+thumb_alt: "Robot arms with dexterous hands packing a box on a desk"
 ---
 
 We turn ordinary egocentric video of a person doing a task into the same task performed

@@ -2,6 +2,8 @@
 title: "CausalPlan: Causal Structure for LLM Multi-Agent Planning"
 summary: "Learning what actually enables what in a task, then using that structure to steer an LLM agent's decisions — no fine-tuning required."
 paper: https://arxiv.org/pdf/2508.13721
+thumb: /assets/images/demos/causalplan.jpg
+thumb_alt: "Two agents working in a grid-based Overcooked kitchen"
 ---
 
 Large language models can describe a task beautifully and still act incoherently: reaching

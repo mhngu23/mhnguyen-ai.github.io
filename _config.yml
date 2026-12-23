@@ -15,11 +15,13 @@ defaults:
       layout: demo
 
 header_pages:
-  - education.md
-  - experience.md
   - publications.md
-  - talks.md
   - demos.md
+  - experience.md
+  - talks.md
+  - contact.md
+
+footer_pages:
+  - education.md
   - awards.md
   - service.md
-  - contact.md
