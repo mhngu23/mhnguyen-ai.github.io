@@ -14,7 +14,6 @@ International Symposium on Information and Communication Technology
 
 **Reviewer** · NeurIPS 2026  
 Conference on Neural Information Processing Systems
-- Served as a programme committee reviewer for the main track.
 
 **Reviewer** · ICLR 2026  
 International Conference on Learning Representations

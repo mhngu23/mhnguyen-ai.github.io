@@ -122,6 +122,23 @@ permalink: /publications/
 
 <p class="preprint-note">Under review / not yet peer-reviewed.</p>
 
+- **arXiv 2026 · 2610.18877**  
+  *[Lotus: Learning to Understand Time-series by Learning to Forecast](https://arxiv.org/pdf/2610.18877)*  
+  Van Dai Do, Huu Hiep Nguyen, **Minh Hoang Nguyen**, Manh Nguyen, Hung Le  
+  **Code**: [DA2I2-SLM/Lotus](https://github.com/DA2I2-SLM/Lotus)  
+  <details>
+  <summary>Abstract</summary>
+  Time-series language models typically align numerical signals with language using labels, captions, or question-answer pairs, without explicitly requiring their representations to preserve how the underlying signals evolve. We introduce forecast grounding, a pretraining principle that requires language-aligned time-series representations to remain predictive of the future evolution before they are adapted to downstream tasks. We instantiate this principle in Lotus, which divides each time-series channel into non-overlapping patches and maps them into the LLM embedding space. It then predicts the next patch from the LLM hidden states of the time-series tokens, encouraging the learned representation to retain temporal information. To capture both temporal changes and periodic patterns, we also propose a temporal-spectral patch representation that combines each raw time-series patch with its spectral representation before mapping it into the LLM embedding space. Across three language model backbones and six downstream evaluation datasets, Lotus achieves the best average performance with minimal trainable parameters, reaching 59.91% accuracy and outperforming the strongest matched baseline by 3.36%. Our representation analyses further show that Lotus uses the numerical input and preserves temporal structure in its learned patch representations. These results establish forecast grounding as a promising pretraining principle, enabling compact time-series language models to outperform models 25-50 times their size on TSRBench. Our code is publicly available at https://github.com/DA2I2-SLM/Lotus
+  </details>
+
+- **arXiv 2026 · 2609.37715**  
+  *[Volatility-Clustering Adaptation for Financial Time Series](https://arxiv.org/pdf/2609.37715)*  
+  Manh Nguyen, **Minh Hoang Nguyen**, Huu Hiep Nguyen, Van Dai Do, Hung Le  
+  <details>
+  <summary>Abstract</summary>
+  Time-series foundation models are increasingly adapted to new domains through fine-tuning on target data, under the implicit assumption that more target data yields better forecasts. We show that this assumption can fail in financial forecasting, where individual price changes are difficult to predict, but large moves tend to cluster, creating alternating calm and turbulent periods. Using financial foundation models trained on price bars of open, high, low, close, and volume, we argue that adapting to financial domains requires training signals beyond next-token prediction. We introduce Volatility-Clustering Adaptation (VCA), which augments next-token cross-entropy with a differentiable penalty on the autocorrelation of squared returns, the standard statistical signature of volatility clustering. This additional objective provides a multi-step training signal by matching the resulting dependence structure of autoregressive rollouts to those of the realized future. Across three asset sets and two evaluation conventions, VCA improves adaptation over the pre-trained model, with the strongest gains under the primary evaluation (FORE), driven primarily by reduced variance error. Overall, our results suggest that effective financial adaptation requires objectives that capture domain-specific temporal structure beyond token-level prediction.
+  </details>
+
 - **arXiv 2026 · 2609.06006**  
   *[Memory in Deep Time-Series Models](https://arxiv.org/pdf/2609.06006)*  
   **Minh Hoang Nguyen**, Huu Hiep Nguyen, Manh Nguyen, Van Dai Do, Dung Nguyen, Hung Le  
