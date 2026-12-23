@@ -55,7 +55,7 @@ title: Hoang (Henry) Nguyen
     <ul class="timeline">
       <li><span class="when">Nov 2026 – Present</span><span><strong>Machine Learning Engineer</strong><br>Atlassian</span></li>
       <li><span class="when">May 2026 – Nov 2026</span><span><strong>Senior Machine Learning Engineer</strong><br>VinRobotics</span></li>
-      <li><span class="when">Nov 2025 – Feb 2026</span><span><strong>Machine Learning (PhD) Engineer</strong><br>Atlassian, internship</span></li>
+      <li><span class="when">Nov 2025 – Feb 2026</span><span><strong>Machine Learning Engineer</strong><br>Atlassian, internship</span></li>
       <li><span class="when">Mar 2025 – Apr 2026</span><span><strong>Research Assistant</strong><br>Deakin University</span></li>
       <li><span class="when">Jul 2021 – Dec 2021</span><span><strong>Python Developer</strong><br>Hyperion Fintech AG, freelance</span></li>
     </ul>

@@ -23,7 +23,7 @@ Hanoi, Vietnam, On-site
 
 ---
 
-## Machine Learning (PhD) Engineer
+## Machine Learning Engineer
 **Atlassian** · Internship · Nov 2025 – Feb 2026  
 Sydney, Australia, On-site
 
