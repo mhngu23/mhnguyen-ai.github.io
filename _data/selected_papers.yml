@@ -7,7 +7,7 @@
   title: "CausalPlan: Empowering Efficient LLM Multi-Agent Collaboration Through Causality-Driven Planning"
   url: https://arxiv.org/pdf/2508.13721
   demo: /demos/causalplan/
-  summary: "Learns how earlier actions and the current state shape what should happen next, then rescores an LLM agent's proposed actions. The LLM needs no fine-tuning."
+  summary: "Learns how earlier actions and the current state shape an agent's next decision, then uses that to rescore the actions an LLM proposes. The LLM needs no fine-tuning."
 
 - venue: ICML 2026
   title: "Reviving Error Correction in Modern Deep Time-Series Forecasting"
