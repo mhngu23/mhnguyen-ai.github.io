@@ -1,15 +1,15 @@
 ---
 layout: default
-title: Minh Hoang Nguyen
+title: Hoang (Henry) Nguyen
 ---
 
 <div style="display:flex; align-items:flex-start; gap:2em; margin-bottom:2em;">
   <div style="flex-shrink:0;">
-    <img src="{{ '/assets/images/avatar.jpeg' | relative_url }}" alt="Henry (Minh Hoang Nguyen)"
+    <img src="{{ '/assets/images/avatar.jpeg' | relative_url }}" alt="Hoang (Henry) Nguyen"
       style="width:110px; height:110px; object-fit:cover; border-radius:50%; border:3px solid #2563eb;" />
   </div>
   <div>
-    <h2 style="margin-top:0;">👋 Hi, I'm <strong>Minh Hoang (Henry) Nguyen</strong></h2>
+    <h2 style="margin-top:0;">👋 Hi, I'm <strong>Hoang (Henry) Nguyen</strong></h2>
     <p style="color:#1e3a6b; font-weight:600; margin:0.25em 0 0.75em;">AI Researcher</p>
     <p>
       <span class="badge">Reinforcement Learning</span>
@@ -48,7 +48,10 @@ My research focuses on advancing the frontiers of artificial intelligence, speci
 ## 💼 Experience
 
 <div class="recent-pub">
-  <span style="color:#2563eb; margin-right:6px;">▸</span><strong>AI Researcher / Management Trainee</strong> &mdash; VinRobotics · Full-time
+  <span style="color:#2563eb; margin-right:6px;">▸</span><strong>Machine Learning Engineer</strong> &mdash; Atlassian · Full-time
+</div>
+<div class="recent-pub">
+  <span style="color:#2563eb; margin-right:6px;">▸</span><strong>Senior Machine Learning Engineer</strong> &mdash; VinRobotics · Full-time
 </div>
 <div class="recent-pub">
   <span style="color:#2563eb; margin-right:6px;">▸</span><strong>Machine Learning (PhD) Engineer</strong> &mdash; Atlassian · Internship
@@ -67,15 +70,15 @@ My research focuses on advancing the frontiers of artificial intelligence, speci
 ## 📖 Recent Publications
 
 <div class="recent-pub">
+  <span style="color:#2563eb; margin-right:6px;">▸</span><strong>AAMAS 2027</strong> &mdash; <em>CLAP: Multi-Step Action-to-Goal Planning via Causality-Guided LLM Agents</em>
+</div>
+
+<div class="recent-pub">
+  <span style="color:#2563eb; margin-right:6px;">▸</span><strong>AAMAS 2027</strong> &mdash; <em>Steering Frozen Vision-Language Models with Retrieved Action Labels</em>
+</div>
+
+<div class="recent-pub">
   <span style="color:#2563eb; margin-right:6px;">▸</span><strong>TMLR 2026</strong> &mdash; <a href="https://arxiv.org/pdf/2508.13721"><em>CausalPlan: Empowering Efficient LLM Multi-Agent Collaboration Through Causality-Driven Planning</em></a>
-</div>
-
-<div class="recent-pub">
-  <span style="color:#2563eb; margin-right:6px;">▸</span><strong>ICML 2026</strong> &mdash; <a href="https://arxiv.org/pdf/2605.21088"><em>Reviving Error Correction in Modern Deep Time-Series Forecasting</em></a>
-</div>
-
-<div class="recent-pub">
-  <span style="color:#2563eb; margin-right:6px;">▸</span><strong>AISTATS 2026</strong> &mdash; <a href="https://arxiv.org/pdf/2602.01588"><em>Spectral Text Fusion: A Frequency-Aware Approach to Multimodal Time-Series Forecasting</em></a>
 </div>
 
 <a href="{{ '/publications/' | relative_url }}">View all publications →</a>

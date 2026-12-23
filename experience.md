@@ -4,13 +4,22 @@ title: Experience
 permalink: /experience/
 ---
 
-## AI Researcher / Management Trainee
-**VinRobotics** · Full-time · Jun 2026 – Present  
-Hanoi, Vietnam
+## Machine Learning Engineer
+**Atlassian** · Full-time · Nov 2026 – Present  
+Sydney, Australia
 
-- Contributing to a vision-language-action (VLA) foundation model programme for robot manipulation.
-- Fine-tuning vision-language models (VLMs) for video captioning and timestamped event-boundary detection on manipulation data.
-- Building a retargeting and inpainting pipeline that composites a robot arm into human egocentric video, converting first-person demonstrations into robot-ready training data for the foundation model.
+- Working on the Rovo Chat team.
+
+---
+
+## Senior Machine Learning Engineer
+**VinRobotics** · Full-time · May 2026 – Nov 2026  
+Hanoi, Vietnam, On-site
+
+- Joined under the CTO Trainee Track.
+- Contributed to a vision-language-action (VLA) foundation model programme for robot manipulation.
+- Fine-tuned vision-language models (VLMs) for video captioning and timestamped event-boundary detection on manipulation data.
+- Built a retargeting and inpainting pipeline that composites a robot arm into human egocentric video, converting first-person demonstrations into robot-ready training data for the foundation model.
 
 ---
 

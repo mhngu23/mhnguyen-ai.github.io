@@ -6,6 +6,24 @@ permalink: /publications/
 
 ## 📚 Peer-Reviewed Publications
 
+### 2027
+
+- **AAMAS 2027**  
+  *CLAP: Multi-Step Action-to-Goal Planning via Causality-Guided LLM Agents*  
+  **Authors**: **Minh Hoang Nguyen**, Linh Le, Thin Nguyen, Hung Le  
+  <details>
+  <summary>Abstract</summary>
+  Integrating structural reasoning into artificial intelligence is important for building reliable autonomous systems. Although Large Language Models (LLMs) excel at sequential decision-making, their predictions are primarily driven by statistical patterns and may not reliably capture the underlying dynamics of an environment. As a result, they often produce plans based on spurious correlations, leading to failures in complex, long-horizon tasks. To bridge this gap between statistical prediction and structured reasoning, we propose Causal LLM-Agent Planning (CLAP), a framework that synergizes generative language models with learned structural abstractions. Unlike prior methods that infer causal knowledge through prompting, which is often error-prone and fails to capture environment dynamics, CLAP learns a transition model directly from trajectories in an end-to-end manner. During inference, this learned model evaluates the structural relevance of candidate subgoals, allowing CLAP to prioritize those with the highest probability of driving long-term task success. We validate this approach in stochastic simulation environments that proxy for real-world coordination (Overcooked) and resource management (Crafter) tasks. Empirical results show that CLAP achieves state-of-the-art task completion rates across multiple seeds, consistently outperforming standard RL baselines, LLM-agent baselines, and prior causal integration methods. These results demonstrate that integrating structural inductive biases into LLM multi-step planning improves robustness and goal-directed behaviour, enabling more reliable and grounded decision-making.
+  </details>
+
+- **AAMAS 2027**  
+  *Steering Frozen Vision-Language Models with Retrieved Action Labels*  
+  **Authors**: Van Dai Do, **Minh Hoang Nguyen**, Huu Hiep Nguyen, Hung Le  
+  <details>
+  <summary>Abstract</summary>
+  Vision-language models (VLMs) can interpret visual observations and choose actions in interactive environments, but their choices are often unreliable, even when their internal representations already carry the information needed to act well. We propose Retrieval-Augmented Steering (RAST), a training-free method that uses expert action labels to guide a frozen VLM through activation steering. RAST first runs the frozen model on states it has visited and stores its internal activations together with the actions an expert would take there, so that the memory links the model's representation of a decision to the expert's choice. At a new state, RAST retrieves from the memory the labels stored with the nearest activations, takes their majority vote as the steering target, and edits the model's activations at the decision token toward it, intervening only when retrieval is confident. The target therefore adapts to every decision, the labels are reused without adding examples to the prompt, and no model parameter changes. We evaluate RAST against fine-tuning and six activation-steering baselines across six BALROG environments and four backbones, sharing expert-labelled data within each comparison. Across six BALROG environments and four backbones, RAST improves the benchmark score over the unsteered model in 21 of 24 settings, with an average gain of 7.4%. It also exceeds the strongest activation-steering baseline selected separately for each comparison by 4.7% on average, without updating the model parameters.
+  </details>
+
 ### 2026
 
 - **NeurIPS 2026**  
