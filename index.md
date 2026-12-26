@@ -67,7 +67,7 @@ title: Hoang (Henry) Nguyen
   <h2>Education</h2>
   <div>
     <ul class="timeline">
-      <li><span class="when">2023 – 2025</span><span><strong>PhD in Computer Science</strong><br>A²I² Institute, Deakin University</span></li>
+      <li><span class="when">2023 – 2025</span><span><strong>PhD in Computer Science</strong><br>A²I² - Applied Artificial Intelligence Institute, Deakin University</span></li>
       <li><span class="when">2021 – 2022</span><span><strong>Master of Artificial Intelligence</strong><br>RMIT University, GPA 3.95/4.0</span></li>
       <li><span class="when">2015 – 2019</span><span><strong>Bachelor with Honours in Civil Engineering</strong><br>Monash University</span></li>
     </ul>

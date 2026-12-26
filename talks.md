@@ -38,6 +38,6 @@ permalink: /talks/
 ## Research Communication
 
 - **3 Minute Thesis (3MT) Competition** · June 2024  
-  Applied Artificial Intelligence Institute (A²I²), Deakin University.  
+  A²I² - Applied Artificial Intelligence Institute, Deakin University.  
   **Winner** and **People's Choice Award** — presented my PhD research on decision-making agents to a non-specialist audience in under three minutes.  
   <a href="{{ '/awards/' | relative_url }}">See awards</a>

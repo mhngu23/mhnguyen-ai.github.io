@@ -10,11 +10,11 @@ permalink: /awards/
   Issued by IJCAI 2025. Awarded US$1,000 — selected as 1 of 303 applicants.
 
 - **Winner & People's Choice Award — 3 Minute Thesis Competition** · June 2024  
-  Issued by Applied Artificial Intelligence Institute (A²I²), Deakin University.  
+  Issued by A²I² - Applied Artificial Intelligence Institute, Deakin University.  
   Received two awards for delivering an engaging and accessible thesis presentation at the 3MT competition.
 
 - **Deakin University Postgraduate Research Scholarship** · Feb. 2023  
-  Issued by Applied Artificial Intelligence Institute (A²I²), Deakin University.  
+  Issued by A²I² - Applied Artificial Intelligence Institute, Deakin University.  
   Received full scholarship and stipend for PhD research.
 
 ---
